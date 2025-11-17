@@ -1,0 +1,703 @@
+[20-Oct-2025 14:22:06 Europe/Berlin] SQLSTATE[HY000] [1049] Unknown database 'hotel'
+[20-Oct-2025 14:22:06 Europe/Berlin] PHP Fatal error:  Uncaught RuntimeException: Database connection error. in E:\konyvek-oop\app\Database\Database.php:36
+Stack trace:
+#0 E:\konyvek-oop\app\Database\Database.php(43): App\Database\Database->__construct(Array)
+#1 E:\konyvek-oop\app\Models\Model.php(17): App\Database\Database::getInstance()
+#2 E:\konyvek-oop\app\Models\Author.php(14): App\Models\Model->__construct()
+#3 E:\konyvek-oop\app\Controllers\AuthorController.php(10): App\Models\Author->__construct()
+#4 E:\konyvek-oop\app\Routing\Router.php(51): App\Controllers\AuthorController->__construct()
+#5 E:\konyvek-oop\app\Routing\Router.php(28): App\Routing\Router->handleGetRequests('/authors')
+#6 E:\konyvek-oop\app\Routing\Router.php(21): App\Routing\Router->dispatch('GET', '/authors')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Database\Database.php on line 36
+[20-Oct-2025 14:22:41 Europe/Berlin] View not found: E:\konyvek-oop\app\Views\authors/index.php
+[20-Oct-2025 14:24:30 Europe/Berlin] View not found: E:\konyvek-oop\app\Views\authors/index.php
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 8
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 9
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 12
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 16
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 8
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 9
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 12
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 16
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 8
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 9
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 12
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 16
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 8
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 9
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 12
+[20-Oct-2025 14:24:43 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 16
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 13
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 17
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 13
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 17
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 13
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 17
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$name in E:\konyvek-oop\app\Views\authors\index.php on line 13
+[20-Oct-2025 14:25:47 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Author::$age in E:\konyvek-oop\app\Views\authors\index.php on line 17
+[24-Oct-2025 17:31:24 UTC] SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[24-Oct-2025 17:31:24 UTC] PHP Fatal error:  Uncaught RuntimeException: Database connection error. in /run/media/huba/OVIRT/konyvek-oop/app/Database/Database.php:36
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Database/Database.php(43): App\Database\Database->__construct()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Models/Model.php(17): App\Database\Database::getInstance()
+#2 /run/media/huba/OVIRT/konyvek-oop/app/Models/Author.php(14): App\Models\Model->__construct()
+#3 /run/media/huba/OVIRT/konyvek-oop/app/Controllers/AuthorController.php(10): App\Models\Author->__construct()
+#4 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(51): App\Controllers\AuthorController->__construct()
+#5 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(28): App\Routing\Router->handleGetRequests()
+#6 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(21): App\Routing\Router->dispatch()
+#7 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Database/Database.php on line 36
+[24-Oct-2025 20:05:34 UTC] View not found: /run/media/huba/OVIRT/konyvek-oop/app/Views/categories/create.php
+[24-Oct-2025 20:08:29 UTC] PHP Fatal error:  Uncaught TypeError: App\Controllers\CategoryController::edit(): Argument #1 ($id) must be of type int, string given, called in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php on line 100 and defined in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php:27
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(100): App\Controllers\CategoryController->edit()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(33): App\Routing\Router->handlePostRequests()
+#2 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(22): App\Routing\Router->dispatch()
+#3 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#4 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php on line 27
+[24-Oct-2025 20:09:06 UTC] PHP Fatal error:  Uncaught TypeError: App\Controllers\CategoryController::edit(): Argument #1 ($id) must be of type int, string given, called in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php on line 100 and defined in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php:27
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(100): App\Controllers\CategoryController->edit()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(33): App\Routing\Router->handlePostRequests()
+#2 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(22): App\Routing\Router->dispatch()
+#3 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#4 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php on line 27
+[24-Oct-2025 20:11:04 UTC] PHP Fatal error:  Uncaught TypeError: App\Controllers\CategoryController::edit(): Argument #1 ($id) must be of type int, string given, called in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php on line 100 and defined in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php:27
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(100): App\Controllers\CategoryController->edit()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(33): App\Routing\Router->handlePostRequests()
+#2 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(22): App\Routing\Router->dispatch()
+#3 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#4 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Controllers/CategoryController.php on line 27
+[24-Oct-2025 20:24:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Controllers\PublisherController" not found in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php:63
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(31): App\Routing\Router->handleGetRequests()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(23): App\Routing\Router->dispatch()
+#2 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#3 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php on line 63
+[24-Oct-2025 20:25:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Controllers\PublisherController" not found in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php:63
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(31): App\Routing\Router->handleGetRequests()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(23): App\Routing\Router->dispatch()
+#2 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#3 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php on line 63
+[24-Oct-2025 21:51:23 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'cim' in 'order clause'
+[24-Oct-2025 21:53:21 UTC] SELECT * FROM `kategoria`  ORDER BY cim ASC;
+[24-Oct-2025 21:53:21 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'cim' in 'order clause'
+[24-Oct-2025 21:53:56 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:53:56 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:53:56 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:53:56 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:53:56 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:53:56 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:54:25 UTC] SELECT * FROM `kategoria`  ORDER BY nev ASC;
+[24-Oct-2025 21:54:31 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:54:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:54:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:54:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:54:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:54:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:39 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:57:39 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:39 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:39 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:39 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:39 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:57:41 UTC] SELECT * FROM `iro`  ORDER BY nev ASC;
+[24-Oct-2025 21:57:45 UTC] SELECT * FROM `kategoria`  ORDER BY nev ASC;
+[24-Oct-2025 21:57:46 UTC] SELECT * FROM `kiado`  ORDER BY nev ASC;
+[24-Oct-2025 21:58:00 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:58:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:54 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:58:54 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:54 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:54 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:58:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:21 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:59:21 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:21 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:21 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:22 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:22 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:49 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 21:59:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:50 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 21:59:50 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:00 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:13 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:14 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:14 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:19 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:22 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:23 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:23 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:23 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:23 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:23 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:32 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:32 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:48 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:48 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:49 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:54 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:00:54 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:00:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:42 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:01:42 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:42 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:42 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:42 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:42 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:55 UTC] SELECT * FROM `konyv`  ORDER BY cim ASC;
+[24-Oct-2025 22:01:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:01:55 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:53 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:53 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:53 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:53 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:36:53 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:40:11 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'iro' in 'field list'
+[24-Oct-2025 22:40:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:40:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:40:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:40:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:40:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:18 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:18 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:18 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:19 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function App\Models\filterForeignFields() in /run/media/huba/OVIRT/konyvek-oop/app/Models/Model.php:124
+Stack trace:
+#0 /run/media/huba/OVIRT/konyvek-oop/app/Controllers/BookController.php(78): App\Models\Model->create()
+#1 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(86): App\Controllers\BookController->save()
+#2 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(35): App\Routing\Router->handlePostRequests()
+#3 /run/media/huba/OVIRT/konyvek-oop/app/Routing/Router.php(24): App\Routing\Router->dispatch()
+#4 /run/media/huba/OVIRT/konyvek-oop/public/index.php(10): App\Routing\Router->handle()
+#5 {main}
+  thrown in /run/media/huba/OVIRT/konyvek-oop/app/Models/Model.php on line 124
+[24-Oct-2025 22:46:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:11 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:30 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'iro' in 'field list'
+[24-Oct-2025 22:46:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:46:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:48:13 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'iro' in 'field list'
+[24-Oct-2025 22:48:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:48:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:48:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:48:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:48:13 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:16 UTC] INSERT INTO `konyv` (cim, ar, leiras, iro, kiado, kategoria, isbn) VALUES (:cim, :ar, :leiras, :iro, :kiado, :kategoria, :isbn)
+[24-Oct-2025 22:49:16 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'iro' in 'field list'
+[24-Oct-2025 22:49:16 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:16 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:16 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:16 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:17 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:51 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:51 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:51 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:51 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:49:51 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:06 UTC] INSERT INTO `konyv` (cim, ar, leiras, iro_id, kiado_id, kategoria_id, isbn) VALUES (:cim, :ar, :leiras, :iro_id, :kiado_id, :kategoria_id, :isbn)
+[24-Oct-2025 22:50:06 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:06 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:06 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[24-Oct-2025 22:50:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:28:31 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:29 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:29 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:29 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:29 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:29 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:37:30 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:01 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:02 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:07 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:08 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:37 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:38:59 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:39:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:39:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:39:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 10:39:00 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 11:29:05 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 11:29:05 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 11:29:05 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 11:29:05 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[25-Oct-2025 11:29:06 UTC] PHP Warning:  Undefined property: App\Models\Book::$borito in /run/media/huba/OVIRT/konyvek-oop/app/Views/books/index.php on line 14
+[03-Nov-2025 13:47:17 Europe/Berlin] SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[03-Nov-2025 13:47:17 Europe/Berlin] PHP Fatal error:  Uncaught RuntimeException: Database connection error. in E:\konyvek-oop\app\Database\Database.php:36
+Stack trace:
+#0 E:\konyvek-oop\app\Database\Database.php(43): App\Database\Database->__construct(Array)
+#1 E:\konyvek-oop\app\Models\Model.php(23): App\Database\Database::getInstance()
+#2 E:\konyvek-oop\app\Models\Author.php(14): App\Models\Model->__construct()
+#3 E:\konyvek-oop\app\Controllers\AuthorController.php(10): App\Models\Author->__construct()
+#4 E:\konyvek-oop\app\Routing\Router.php(60): App\Controllers\AuthorController->__construct()
+#5 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/authors')
+#6 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/authors')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Database\Database.php on line 36
+[03-Nov-2025 13:55:25 Europe/Berlin] SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES)
+[03-Nov-2025 13:55:25 Europe/Berlin] PHP Fatal error:  Uncaught RuntimeException: Database connection error: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in E:\konyvek-oop\app\Database\Database.php:36
+Stack trace:
+#0 E:\konyvek-oop\app\Database\Database.php(43): App\Database\Database->__construct(Array)
+#1 E:\konyvek-oop\app\Models\Model.php(23): App\Database\Database::getInstance()
+#2 E:\konyvek-oop\app\Models\Book.php(34): App\Models\Model->__construct()
+#3 E:\konyvek-oop\app\Controllers\BookController.php(13): App\Models\Book->__construct()
+#4 E:\konyvek-oop\app\Routing\Router.php(56): App\Controllers\BookController->__construct()
+#5 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/books')
+#6 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/books')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Database\Database.php on line 36
+[03-Nov-2025 13:55:41 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:55:41 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Cannot assign null to property App\Models\Book::$iro of type string in E:\konyvek-oop\app\Models\Book.php:47
+Stack trace:
+#0 E:\konyvek-oop\app\Models\Model.php(42): App\Models\Book->setForeignFields()
+#1 E:\konyvek-oop\app\Models\Model.php(102): App\Models\Model->mapToModel(Array)
+#2 E:\konyvek-oop\app\Controllers\BookController.php(19): App\Models\Model->all(Array)
+#3 E:\konyvek-oop\app\Routing\Router.php(57): App\Controllers\BookController->index()
+#4 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/books')
+#5 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/books')
+#6 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#7 {main}
+  thrown in E:\konyvek-oop\app\Models\Book.php on line 47
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:27 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:28 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:28 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:28 Europe/Berlin] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'konyvek.kategoria' doesn't exist
+[03-Nov-2025 13:56:28 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'where clause'
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 13:56:28 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:54 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:54 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:54 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:08:55 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:48 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:09:49 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:07 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:20 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:29 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:30 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:30 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:30 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:30 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:30 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:31 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:33 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$borito in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:11:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Object of class App\Models\Book could not be converted to string in E:\konyvek-oop\app\Views\books\index.php:14
+Stack trace:
+#0 E:\konyvek-oop\app\Views\View.php(24): include()
+#1 E:\konyvek-oop\app\Controllers\Controller.php(40): App\Views\View::render('books/index', Array)
+#2 E:\konyvek-oop\app\Controllers\BookController.php(21): App\Controllers\Controller->render('books/index', Array)
+#3 E:\konyvek-oop\app\Routing\Router.php(57): App\Controllers\BookController->index()
+#4 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/books')
+#5 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/books')
+#6 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#7 {main}
+  thrown in E:\konyvek-oop\app\Views\books\index.php on line 14
+[03-Nov-2025 14:13:25 Europe/Berlin] INSERT INTO `iro` (nev, szul_datum, info) VALUES (:nev, :szul_datum, :info)
+[03-Nov-2025 14:17:16 Europe/Berlin] INSERT INTO `konyv` (cim, ar, leiras, iro_id, kiado_id, kategoria_id, isbn) VALUES (:cim, :ar, :leiras, :iro_id, :kiado_id, :kategoria_id, :isbn)
+[03-Nov-2025 14:17:17 Europe/Berlin] SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '9780261102361' for key 'PRIMARY'
+[03-Nov-2025 14:17:58 Europe/Berlin] INSERT INTO `konyv` (cim, ar, leiras, iro_id, kiado_id, kategoria_id, isbn) VALUES (:cim, :ar, :leiras, :iro_id, :kiado_id, :kategoria_id, :isbn)
+[03-Nov-2025 14:19:04 Europe/Berlin] INSERT INTO `konyv` (cim, ar, leiras, iro_id, kiado_id, kategoria_id, isbn) VALUES (:cim, :ar, :leiras, :iro_id, :kiado_id, :kategoria_id, :isbn)
+[03-Nov-2025 14:23:05 Europe/Berlin] PHP Warning:  Undefined variable $book in E:\konyvek-oop\app\Views\books\index.php on line 18
+[03-Nov-2025 14:23:05 Europe/Berlin] PHP Warning:  Attempt to read property "iro" on null in E:\konyvek-oop\app\Views\books\index.php on line 18
+[03-Nov-2025 14:23:05 Europe/Berlin] PHP Warning:  Undefined variable $authors in E:\konyvek-oop\app\Views\books\index.php on line 18
+[03-Nov-2025 14:23:05 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: generateSelect(): Argument #3 ($selected) must be of type string, null given, called in E:\konyvek-oop\app\Views\books\index.php on line 18 and defined in E:\konyvek-oop\app\Views\books\index.php:5
+Stack trace:
+#0 E:\konyvek-oop\app\Views\books\index.php(18): generateSelect('iro_id', '\xC3\x8Dr\xC3\xB3', NULL, NULL)
+#1 E:\konyvek-oop\app\Views\View.php(24): include('E:\\konyvek-oop\\...')
+#2 E:\konyvek-oop\app\Controllers\Controller.php(40): App\Views\View::render('books/index', Array)
+#3 E:\konyvek-oop\app\Controllers\BookController.php(21): App\Controllers\Controller->render('books/index', Array)
+#4 E:\konyvek-oop\app\Routing\Router.php(57): App\Controllers\BookController->index()
+#5 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/books')
+#6 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/books')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Views\books\index.php on line 5
+[03-Nov-2025 14:23:59 Europe/Berlin] PHP Warning:  Undefined variable $authors in E:\konyvek-oop\app\Views\books\index.php on line 17
+[03-Nov-2025 14:23:59 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: generateSelect(): Argument #3 ($data) must be of type array, null given, called in E:\konyvek-oop\app\Views\books\index.php on line 17 and defined in E:\konyvek-oop\app\Views\books\index.php:5
+Stack trace:
+#0 E:\konyvek-oop\app\Views\books\index.php(17): generateSelect('iro_id', '\xC3\x8Dr\xC3\xB3', NULL)
+#1 E:\konyvek-oop\app\Views\View.php(24): include('E:\\konyvek-oop\\...')
+#2 E:\konyvek-oop\app\Controllers\Controller.php(40): App\Views\View::render('books/index', Array)
+#3 E:\konyvek-oop\app\Controllers\BookController.php(21): App\Controllers\Controller->render('books/index', Array)
+#4 E:\konyvek-oop\app\Routing\Router.php(57): App\Controllers\BookController->index()
+#5 E:\konyvek-oop\app\Routing\Router.php(32): App\Routing\Router->handleGetRequests('/books')
+#6 E:\konyvek-oop\app\Routing\Router.php(24): App\Routing\Router->dispatch('GET', '/books')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Views\books\index.php on line 5
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:46:18 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:47:21 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 23
+[10-Nov-2025 13:58:57 Europe/Berlin] PHP Warning:  Undefined array key "iro_id" in E:\konyvek-oop\app\Views\books\index.php on line 18
+[10-Nov-2025 13:58:57 Europe/Berlin] PHP Warning:  Undefined array key "kiado_id" in E:\konyvek-oop\app\Views\books\index.php on line 19
+[10-Nov-2025 13:58:57 Europe/Berlin] PHP Warning:  Undefined array key "kategoria_id" in E:\konyvek-oop\app\Views\books\index.php on line 20
+[17-Nov-2025 14:06:57 Europe/Berlin] PHP Fatal error:  New expressions are not supported in this context in E:\konyvek-oop\app\Models\Rate.php on line 9
+[17-Nov-2025 14:07:26 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nev' in 'order clause'
+[17-Nov-2025 14:07:58 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nev' in 'order clause'
+[17-Nov-2025 14:08:03 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nev' in 'order clause'
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:09 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\create.php on line 9
+[17-Nov-2025 14:09:56 Europe/Berlin] INSERT INTO `ertekeles` (isbn, ertekeles, konyv) VALUES (:isbn, :ertekeles, :konyv)
+[17-Nov-2025 14:09:56 Europe/Berlin] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'konyv' in 'field list'
+[17-Nov-2025 14:12:17 Europe/Berlin] INSERT INTO `ertekeles` (isbn, ertekeles) VALUES (:isbn, :ertekeles)
+[17-Nov-2025 14:14:25 Europe/Berlin] PHP Warning:  Undefined variable $books in E:\konyvek-oop\app\Views\rates\edit.php on line 16
+[17-Nov-2025 14:14:25 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: generateSelect(): Argument #4 ($data) must be of type array, null given, called in E:\konyvek-oop\app\Views\rates\edit.php on line 16 and defined in E:\konyvek-oop\app\Views\rates\edit.php:3
+Stack trace:
+#0 E:\konyvek-oop\app\Views\rates\edit.php(16): generateSelect('isbn', 'K\xC3\xB6nyv', 9780747538493, NULL)
+#1 E:\konyvek-oop\app\Views\View.php(24): include('E:\\konyvek-oop\\...')
+#2 E:\konyvek-oop\app\Controllers\Controller.php(40): App\Views\View::render('rates/edit', Array)
+#3 E:\konyvek-oop\app\Controllers\RateController.php(39): App\Controllers\Controller->render('rates/edit', Array)
+#4 E:\konyvek-oop\app\Routing\Router.php(162): App\Controllers\RateController->edit(1)
+#5 E:\konyvek-oop\app\Routing\Router.php(36): App\Routing\Router->handlePostRequests('/rates/edit')
+#6 E:\konyvek-oop\app\Routing\Router.php(25): App\Routing\Router->dispatch('POST', '/rates/edit')
+#7 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#8 {main}
+  thrown in E:\konyvek-oop\app\Views\rates\edit.php on line 3
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:36 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:37 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 10
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:15:53 Europe/Berlin] PHP Warning:  Undefined property: App\Models\Book::$isbn in E:\konyvek-oop\app\Views\rates\edit.php on line 9
+[17-Nov-2025 14:24:45 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Cannot assign array to property App\Models\Book::$atlag of type float in E:\konyvek-oop\app\Models\Book.php:57
+Stack trace:
+#0 E:\konyvek-oop\app\Models\Model.php(42): App\Models\Book->setForeignFields()
+#1 E:\konyvek-oop\app\Models\Model.php(102): App\Models\Model->mapToModel(Array)
+#2 E:\konyvek-oop\app\Controllers\BookController.php(28): App\Models\Model->all(Array)
+#3 E:\konyvek-oop\app\Routing\Router.php(60): App\Controllers\BookController->index()
+#4 E:\konyvek-oop\app\Routing\Router.php(33): App\Routing\Router->handleGetRequests('/books')
+#5 E:\konyvek-oop\app\Routing\Router.php(25): App\Routing\Router->dispatch('GET', '/books')
+#6 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#7 {main}
+  thrown in E:\konyvek-oop\app\Models\Book.php on line 57
+[17-Nov-2025 14:25:07 Europe/Berlin] PHP Warning:  Undefined array key 0 in E:\konyvek-oop\app\Models\Rate.php on line 29
+[17-Nov-2025 14:25:07 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Cannot assign null to property App\Models\Book::$atlag of type float in E:\konyvek-oop\app\Models\Book.php:57
+Stack trace:
+#0 E:\konyvek-oop\app\Models\Model.php(42): App\Models\Book->setForeignFields()
+#1 E:\konyvek-oop\app\Models\Model.php(102): App\Models\Model->mapToModel(Array)
+#2 E:\konyvek-oop\app\Controllers\BookController.php(28): App\Models\Model->all(Array)
+#3 E:\konyvek-oop\app\Routing\Router.php(60): App\Controllers\BookController->index()
+#4 E:\konyvek-oop\app\Routing\Router.php(33): App\Routing\Router->handleGetRequests('/books')
+#5 E:\konyvek-oop\app\Routing\Router.php(25): App\Routing\Router->dispatch('GET', '/books')
+#6 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#7 {main}
+  thrown in E:\konyvek-oop\app\Models\Book.php on line 57
+[17-Nov-2025 14:26:02 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Cannot assign array to property App\Models\Book::$atlag of type float in E:\konyvek-oop\app\Models\Book.php:57
+Stack trace:
+#0 E:\konyvek-oop\app\Models\Model.php(42): App\Models\Book->setForeignFields()
+#1 E:\konyvek-oop\app\Models\Model.php(102): App\Models\Model->mapToModel(Array)
+#2 E:\konyvek-oop\app\Controllers\BookController.php(28): App\Models\Model->all(Array)
+#3 E:\konyvek-oop\app\Routing\Router.php(60): App\Controllers\BookController->index()
+#4 E:\konyvek-oop\app\Routing\Router.php(33): App\Routing\Router->handleGetRequests('/books')
+#5 E:\konyvek-oop\app\Routing\Router.php(25): App\Routing\Router->dispatch('GET', '/books')
+#6 E:\konyvek-oop\public\index.php(10): App\Routing\Router->handle()
+#7 {main}
+  thrown in E:\konyvek-oop\app\Models\Book.php on line 57
